@@ -1,0 +1,6 @@
+// Global interfaces
+export interface User {
+  id: number;
+  username: string;
+  email: string;
+}
